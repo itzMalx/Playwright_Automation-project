@@ -12,6 +12,9 @@ import {CourseCategoryPage} from '../pages/courseCategoryPage';
 import { AddModelPage } from '../pages/addModelServicePage';
 import { ModelSearchPage } from '../pages/modelsSearchpage';
 import { PedagogyPage } from '../pages/pedagogyPage';
+import { FilterPage } from '../pages/Filterpage';
+import { AddClientPage } from '../pages/addClientModalPage';
+import { LoginNavigationPage } from '../pages/loginNavigationPage';
 
 
 export class glitchworld extends World {
@@ -35,7 +38,9 @@ export class glitchworld extends World {
     dynamicFieldPage!:DynamicFieldPage
     courseCategoryPage!:CourseCategoryPage
     pedagogyPage!:PedagogyPage
-
+    filterPage!:FilterPage
+    addClientPage!:AddClientPage
+    loginnav!:LoginNavigationPage
 
 }
 
