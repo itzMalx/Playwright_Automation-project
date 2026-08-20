@@ -1,3 +1,4 @@
+import { CourseStructurePage } from './../pages/courseStructurePage';
 import { expect } from '@playwright/test';
 import { Given, When, Then } from '@cucumber/cucumber'
 import { glitchworld } from '../world/customworld';
@@ -28,13 +29,22 @@ When('Admin clicks the Add Module icon', async function (this: glitchworld) {
     await this.courseStructurePage.module()
 });
 
-When('Admin enters the required module details', async function (this: glitchworld) {
-    await this.courseStructurePage.fillTitle(courseStructure.title)
-    logger.info("Added module:", courseStructure.title)
+// When('Admin enters the required module details', async function (this: glitchworld) {
+//     await this.courseStructurePage.fillTitle(courseStructure.title)
+//     logger.info("Added module:", courseStructure.title)
+// });
+
+When('Admin enters the required {string} details', async function (moduleName:string) {
+    await this.courseStructurePage.fillTitle(moduleName)
+    logger.info("Added module:", moduleName)
 });
 
 When('Admin clicks the Add Module button', async function (this: glitchworld) {
     await this.courseStructurePage.clickAddModule()
+});
+
+When('click the Add Module button', async function (this: glitchworld) {
+  await this.courseStructurePage.clickAddModuleWithEmptyTitle()
 });
 
 Then('the newly added module should be displayed in the Module table', async function (this: glitchworld) {
@@ -74,7 +84,8 @@ When('Admin clicks the Add Module button without filling the mandatory field', a
     await this.courseStructurePage.clickSave()
 });
 
-Then('an error message should be displayed', async function (this: glitchworld) {
-    expect(await this.courseStructurePage.errorMessage()).toContain("Title is required for module")
+Then('an {string} message should be displayed', async function (this: glitchworld,error:string) {
+      expect(await this.courseStructurePage.errorMessage()).toContain(error)
 });
+
 
