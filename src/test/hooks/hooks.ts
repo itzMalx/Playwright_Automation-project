@@ -44,7 +44,7 @@ Before(async function (this: glitchworld, scenario) {
     this.searchPage = new SearchPage(this.page)
     this.addCoursePage = new AddCoursePage(this.page)
     this.servicePage = new SeriveModelPage(this.page)
-    this.filterpage = new FilterPage(this.page)
+    this.filterPage = new FilterPage(this.page)
     this.addClientPage = new AddClientPage(this.page)
     this.dynamicFieldPage = new DynamicFieldPage(this.page)
     this.loginnav = new LoginNavigationPage(this.page)

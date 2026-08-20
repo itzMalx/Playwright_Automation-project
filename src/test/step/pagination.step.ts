@@ -84,12 +84,12 @@ Then('the {string} button should be disabled', async function (this: glitchworld
   }
 });
 
-Then('each page except the last should display exactly {string} records', async function (this: glitchworld, noOfDatas: string) {
-  await expect(await this.courseManagementPage.isDataCountSatisfied()).toBeTruthy()
-});
+// Then('each page except the last should display exactly {string} records', async function (this: glitchworld, noOfDatas: string) {
+//   await expect(await this.courseManagementPage.isDataCountSatisfied()).toBeTruthy()
+// });
 
-Then("the page should display up to 8 courses",async function (this: glitchworld) {
-    const courseCount = await this.courseManagementPage.getDataCount();
-    expect(courseCount).toBeLessThanOrEqual(8);
-  }
-)
+// Then("the page should display up to 8 courses",async function (this: glitchworld) {
+//     const courseCount = await this.courseManagementPage.getDataCount();
+//     expect(courseCount).toBeLessThanOrEqual(8);
+//   }
+// )

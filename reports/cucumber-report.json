@@ -4,17 +4,434 @@
     "elements": [
       {
         "description": "",
-        "id": "pedagogy-management;search-pedagogy-activity",
-        "keyword": "Scenario",
-        "line": 23,
-        "name": "Search pedagogy activity",
+        "id": "mylambigai_7/7/2026-in-course-management-add-course-structure;add-a-new-module-to-the-course-structure",
+        "keyword": "Scenario Outline",
+        "line": 18,
+        "name": "Add a new module to the course structure",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 6107418700
+              "duration": 136277299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Admin on the Dashboard Page after Login",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6548889699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Admin navigate to Course Management Page",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9169546000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "Admin click add Course Structure for the \"KIO-BTI-SKI-001\"",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9152477100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "Admin clicks the Add Module icon",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2657190800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "Admin enters the required \"Testing\" details",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 65245700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "Admin clicks the Add Module button",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:42"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6075612000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 14,
+            "name": "the newly added module should be displayed in the Module table",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:50"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 46526200
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 55764599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Mylambigai",
+            "line": 1
+          },
+          {
+            "name": "@myl",
+            "line": 8
+          },
+          {
+            "name": "@valid",
+            "line": 8
+          },
+          {
+            "name": "@add",
+            "line": 8
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "mylambigai_7/7/2026-in-course-management-add-course-structure;export-the-course-structure-as-an-excel-file",
+        "keyword": "Scenario",
+        "line": 21,
+        "name": "Export the course structure as an Excel file",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 108075700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Admin on the Dashboard Page after Login",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2700552499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Admin navigate to Course Management Page",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10843938600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "Admin clicks the Add Course Structure button for the course",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:55"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1558300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 23,
+            "name": "verifies that a course structure is present in the table",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:59"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7243900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 24,
+            "name": "Admin clicks the Print button",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:67"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1584100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 25,
+            "name": "selects the Excel export option",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:71"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17502958499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 26,
+            "name": "the Excel file should be downloaded",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:75"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2076200
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 21463599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Mylambigai",
+            "line": 1
+          },
+          {
+            "name": "@myl",
+            "line": 20
+          },
+          {
+            "name": "@valid",
+            "line": 20
+          },
+          {
+            "name": "@export",
+            "line": 20
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "mylambigai_7/7/2026-in-course-management-add-course-structure;add-module-with-invalid-module-name",
+        "keyword": "Scenario Outline",
+        "line": 38,
+        "name": "Add module with invalid module name",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 90361499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Admin on the Dashboard Page after Login",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3001028600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Admin navigate to Course Management Page",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11397076900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 30,
+            "name": "Admin clicks Add Course Structure for the \"K-BTI-PT-001\"",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:79"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7304757100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 31,
+            "name": "Admin clicks the Add Module icon",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2994878499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 32,
+            "name": "Admin enters the required \"\" details",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 16255799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 33,
+            "name": "click the Add Module button",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 385086400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 34,
+            "name": "an \"Title is required for module\" message should be displayed",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 38381699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 13653500
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Mylambigai",
+            "line": 1
+          },
+          {
+            "name": "@myl",
+            "line": 28
+          },
+          {
+            "name": "@invalid",
+            "line": 28
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "mylambigai_7/7/2026-in-course-management-add-course-structure",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Mylambigai_7/7/2026 In Course Management Add Course Structure",
+    "tags": [
+      {
+        "name": "@Mylambigai",
+        "line": 1
+      }
+    ],
+    "uri": "src\\test\\feature\\Course Management\\addCourseStructure.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "pedagogy-management;add-a-new-element-to-a-pedagogy-activity",
+        "keyword": "Scenario Outline",
+        "line": 19,
+        "name": "Add a new element to a pedagogy activity",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 93896600
             }
           },
           {
@@ -27,7 +444,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1678471499
+              "duration": 2863364600
             }
           },
           {
@@ -40,7 +457,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 7169222999
+              "duration": 7029445699
             }
           },
           {
@@ -53,7 +470,439 @@
             },
             "result": {
               "status": "passed",
-              "duration": 478397799
+              "duration": 1380352599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "user clicks the View button in the \"I Do\" row",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2281430300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "user clicks the Add Element button",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 360463699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "user enters \"Lecture\" as the element name",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12121900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "user clicks the Create Element button",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:42"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3840812200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "\"Lecture\" should be displayed in the activity list",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2248893700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 7737500
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Mylambigai",
+            "line": 1
+          },
+          {
+            "name": "@myl",
+            "line": 9
+          },
+          {
+            "name": "@valid",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "pedagogy-management;add-a-new-element-to-a-pedagogy-activity",
+        "keyword": "Scenario Outline",
+        "line": 20,
+        "name": "Add a new element to a pedagogy activity",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 91515799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Admin is on the Dashboard page after login",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2109868900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "user clicks the Dynamic Field Settings icon",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10634779999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "user clicks the Pedagogy button",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1357575300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "user clicks the View button in the \"We Do\" row",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2814670200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "user clicks the Add Element button",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 492381699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "user enters \"Discussion\" as the element name",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10607599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "user clicks the Create Element button",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:42"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2823888699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "\"Discussion\" should be displayed in the activity list",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11041700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 8430900
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Mylambigai",
+            "line": 1
+          },
+          {
+            "name": "@myl",
+            "line": 9
+          },
+          {
+            "name": "@valid",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "pedagogy-management;add-a-new-element-to-a-pedagogy-activity",
+        "keyword": "Scenario Outline",
+        "line": 21,
+        "name": "Add a new element to a pedagogy activity",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 79200799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Admin is on the Dashboard page after login",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2430081500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "user clicks the Dynamic Field Settings icon",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6538238699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "user clicks the Pedagogy button",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 892428799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "user clicks the View button in the \"You Do\" row",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2283502199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "user clicks the Add Element button",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 473593200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "user enters \"Assignment\" as the element name",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10767399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "user clicks the Create Element button",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:42"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4338065700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "\"Assignment\" should be displayed in the activity list",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18873999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 9493099
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Mylambigai",
+            "line": 1
+          },
+          {
+            "name": "@myl",
+            "line": 9
+          },
+          {
+            "name": "@valid",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "pedagogy-management;search-pedagogy-activity",
+        "keyword": "Scenario",
+        "line": 23,
+        "name": "Search pedagogy activity",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 91386500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Admin is on the Dashboard page after login",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2122997799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "user clicks the Dynamic Field Settings icon",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7043527200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "user clicks the Pedagogy button",
+            "match": {
+              "location": "src\\test\\step\\pedagogyManagement.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 893718499
             }
           },
           {
@@ -66,7 +915,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 10669341500
+              "duration": 8335414499
             }
           },
           {
@@ -79,7 +928,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 20361400
+              "duration": 10876099
             }
           },
           {
@@ -87,7 +936,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 34107300
+              "duration": 11089500
             }
           }
         ],
@@ -97,7 +946,15 @@
             "line": 1
           },
           {
-            "name": "@Test",
+            "name": "@myl",
+            "line": 22
+          },
+          {
+            "name": "@valid",
+            "line": 22
+          },
+          {
+            "name": "@search",
             "line": 22
           }
         ],

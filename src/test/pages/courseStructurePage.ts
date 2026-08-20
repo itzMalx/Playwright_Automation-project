@@ -1,5 +1,4 @@
-import { expect } from '@playwright/test';
-import { Locator, Page } from 'playwright';
+import { Page } from 'playwright';
 import { BasePage } from './basepage';
 import path from "path";
 
@@ -11,7 +10,7 @@ export class CourseStructurePage extends BasePage {
    private readonly addModuleBtn = this.page.locator("button[type='submit']")
    private readonly moduleList = this.page.locator("//tr//td[1]//div")
    private readonly printBtn = this.page.locator("//span[@class='hidden sm:inline'][text()='Print']")
-   private readonly excelOption = this.page.getByText("Excel")
+   private readonly excelOption = this.page.getByRole('button', { name: 'Excel', exact: true })
    private readonly tableRow = this.page.locator("//tr[@data-slot='table-row']")
    private readonly moreBtn = this.page.getByText("More")
    private readonly hierarchyOpt = this.page.locator("(//div//child::label[contains(@class,'flex items-center justify-between cursor-pointer')])[1]")
@@ -27,6 +26,10 @@ export class CourseStructurePage extends BasePage {
 
    async fillTitle(title: string) {
       await this.fill(this.title, title)
+   }
+
+   async clickAddModuleWithEmptyTitle(){
+      await this.click(this.addModuleBtn)
    }
 
    async clickAddModule() {
@@ -49,7 +52,7 @@ export class CourseStructurePage extends BasePage {
 
    async clickExcel() {
       //console.log(await this.excelOption.isVisible());
-      console.log(await this.excelOption.isEnabled());
+      console.log("Is the Excel button is enabled ",await this.excelOption.isEnabled());
       await this.click(this.excelOption)
    }
 
@@ -81,5 +84,5 @@ export class CourseStructurePage extends BasePage {
    async clickSave() {
       await this.click(this.addModuleBtn)
    }
-
+   
 }

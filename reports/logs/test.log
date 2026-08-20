@@ -1,3 +1,76 @@
+[20-08-2026 23:44:23] INFO  | Browser Launched
+[20-08-2026 23:44:23] INFO  | Navigating to LMS SmartCliff Login Page
+[20-08-2026 23:44:28] INFO  | Entering email: testing1@gmail.com
+[20-08-2026 23:44:29] INFO  | Entering password
+[20-08-2026 23:44:30] INFO  | Login successfull!
+[20-08-2026 23:44:39] INFO  | Navigate to Course Management page
+[20-08-2026 23:44:39] INFO  | Course:
+[20-08-2026 23:44:51] INFO  | Added module:
+[20-08-2026 23:44:57] INFO  | Navigating to LMS SmartCliff Login Page
+[20-08-2026 23:44:59] INFO  | Entering email: testing1@gmail.com
+[20-08-2026 23:44:59] INFO  | Entering password
+[20-08-2026 23:45:00] INFO  | Login successfull!
+[20-08-2026 23:45:11] INFO  | Navigate to Course Management page
+[20-08-2026 23:45:28] INFO  | Navigating to LMS SmartCliff Login Page
+[20-08-2026 23:45:30] INFO  | Entering email: testing1@gmail.com
+[20-08-2026 23:45:30] INFO  | Entering password
+[20-08-2026 23:45:31] INFO  | Login successfull!
+[20-08-2026 23:45:43] INFO  | Navigate to Course Management page
+[20-08-2026 23:45:53] INFO  | Added module:
+[20-08-2026 23:45:54] INFO  | Navigating to LMS SmartCliff Login Page
+[20-08-2026 23:45:55] INFO  | Entering email: testing1@gmail.com
+[20-08-2026 23:45:55] INFO  | Entering password
+[20-08-2026 23:45:56] INFO  | Login successfull!
+[20-08-2026 23:46:03] INFO  | Navigated to Dynamic Field Setting page
+[20-08-2026 23:46:05] INFO  | Click Pedagogy
+[20-08-2026 23:46:07] INFO  | Activity 0: I Do (Teacher Demonstration)
+[20-08-2026 23:46:07] INFO  | Activity 0 = I Do (Teacher Demonstration)
+[20-08-2026 23:46:07] INFO  | Click to view to button for I Do
+[20-08-2026 23:46:07] INFO  | Click Add Element button
+[20-08-2026 23:46:07] INFO  | Entered Element name is Lecture
+[20-08-2026 23:46:11] INFO  | Clicked create element button
+[20-08-2026 23:46:14] INFO  | Lecture found
+[20-08-2026 23:46:14] INFO  | The Lecture is displayed in the table
+[20-08-2026 23:46:14] INFO  | Navigating to LMS SmartCliff Login Page
+[20-08-2026 23:46:15] INFO  | Entering email: testing1@gmail.com
+[20-08-2026 23:46:15] INFO  | Entering password
+[20-08-2026 23:46:16] INFO  | Login successfull!
+[20-08-2026 23:46:26] INFO  | Navigated to Dynamic Field Setting page
+[20-08-2026 23:46:28] INFO  | Click Pedagogy
+[20-08-2026 23:46:30] INFO  | Activity 0: I Do (Teacher Demonstration)
+[20-08-2026 23:46:30] INFO  | Activity 1: We Do (Guided Practice)
+[20-08-2026 23:46:30] INFO  | Activity 1 = We Do (Guided Practice)
+[20-08-2026 23:46:31] INFO  | Click to view to button for We Do
+[20-08-2026 23:46:31] INFO  | Click Add Element button
+[20-08-2026 23:46:31] INFO  | Entered Element name is Discussion
+[20-08-2026 23:46:34] INFO  | Clicked create element button
+[20-08-2026 23:46:34] INFO  | Discussion found
+[20-08-2026 23:46:34] INFO  | The Discussion is displayed in the table
+[20-08-2026 23:46:34] INFO  | Navigating to LMS SmartCliff Login Page
+[20-08-2026 23:46:35] INFO  | Entering email: testing1@gmail.com
+[20-08-2026 23:46:35] INFO  | Entering password
+[20-08-2026 23:46:36] INFO  | Login successfull!
+[20-08-2026 23:46:43] INFO  | Navigated to Dynamic Field Setting page
+[20-08-2026 23:46:44] INFO  | Click Pedagogy
+[20-08-2026 23:46:46] INFO  | Activity 0: I Do (Teacher Demonstration)
+[20-08-2026 23:46:46] INFO  | Activity 1: We Do (Guided Practice)
+[20-08-2026 23:46:46] INFO  | Activity 2: You Do (Independent Practice)
+[20-08-2026 23:46:46] INFO  | Activity 2 = You Do (Independent Practice)
+[20-08-2026 23:46:46] INFO  | Click to view to button for You Do
+[20-08-2026 23:46:47] INFO  | Click Add Element button
+[20-08-2026 23:46:47] INFO  | Entered Element name is Assignment
+[20-08-2026 23:46:51] INFO  | Clicked create element button
+[20-08-2026 23:46:51] INFO  | Assignment found
+[20-08-2026 23:46:51] INFO  | The Assignment is displayed in the table
+[20-08-2026 23:46:51] INFO  | Navigating to LMS SmartCliff Login Page
+[20-08-2026 23:46:52] INFO  | Entering email: testing1@gmail.com
+[20-08-2026 23:46:52] INFO  | Entering password
+[20-08-2026 23:46:53] INFO  | Login successfull!
+[20-08-2026 23:47:00] INFO  | Navigated to Dynamic Field Setting page
+[20-08-2026 23:47:01] INFO  | Click Pedagogy
+[20-08-2026 23:47:01] INFO  | Searching: I Do
+[20-08-2026 23:47:09] INFO  | I Do verified
+[20-08-2026 23:47:09] INFO  | Browser Closed
 [15-07-2026 18:05:00] INFO  | Browser Launched
 [15-07-2026 18:05:06] INFO  | Navigating to LMS SmartCliff Login Page
 [15-07-2026 18:05:06] INFO  | Entering email: testing1@gmail.com

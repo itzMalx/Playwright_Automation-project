@@ -17,7 +17,7 @@ Given("Admin logs in and reaches the Dashboard for Filter", async function (this
 });
 
 Given("Admin opens the Course Management module for Filter", async function (this: glitchworld) {
-  this.filterpage = new FilterPage(this.page);
+  this.filterPage = new FilterPage(this.page);
 
   try {
     await this.dashboardPage.naviagateToCourse();
@@ -31,7 +31,7 @@ Given("Admin opens the Course Management module for Filter", async function (thi
 });
 
 Given("Admin clicks on the Filter button", async function (this: glitchworld) {
-  await this.filterpage.clickFilterButton();
+  await this.filterPage.clickFilterButton();
 });
 
 When("Admin filters courses using valid filter data", async function (this: glitchworld) {
@@ -43,7 +43,7 @@ When("Admin filters courses using valid filter data", async function (this: glit
 
   validFilterData = data[0]!;
 
-  await this.filterpage.selectCategoryLevelAndSort(
+  await this.filterPage.selectCategoryLevelAndSort(
     validFilterData.category,
     validFilterData.level,
     validFilterData.sortBy
@@ -51,7 +51,7 @@ When("Admin filters courses using valid filter data", async function (this: glit
 });
 
 Then("only courses matching the selected category and level should be displayed", async function (this: glitchworld) {
-  await this.filterpage.verifyFilteredResults(
+  await this.filterPage.verifyFilteredResults(
     validFilterData.category,
     validFilterData.level
   );
@@ -66,14 +66,14 @@ When("Admin filters courses using invalid filter data", async function (this: gl
 
   invalidFilterData = data[0]!;
 
-  await this.filterpage.selectStatusAndCategory(
+  await this.filterPage.selectStatusAndCategory(
     invalidFilterData.status,
     invalidFilterData.category
   );
 });
 
 Then("no filter results should be displayed", async function (this: glitchworld) {
-  await this.filterpage.verifyNoResults();
+  await this.filterPage.verifyNoResults();
 });
 
 Given("Admin has applied a category, level, and sort filter", async function (this: glitchworld) {
@@ -85,7 +85,7 @@ Given("Admin has applied a category, level, and sort filter", async function (th
 
   validFilterData = data[0]!;
 
-  await this.filterpage.selectCategoryLevelAndSort(
+  await this.filterPage.selectCategoryLevelAndSort(
     validFilterData.category,
     validFilterData.level,
     validFilterData.sortBy
@@ -93,13 +93,13 @@ Given("Admin has applied a category, level, and sort filter", async function (th
 });
 
 When("Admin clicks on the Clear All button", async function (this: glitchworld) {
-  await this.filterpage.clickClearAll();
+  await this.filterPage.clickClearAll();
 });
 
 Then("Status, Category, and Level should reset to All", async function (this: glitchworld) {
-  await this.filterpage.verifyFiltersReset();
+  await this.filterPage.verifyFiltersReset();
 });
 
 Then("all courses should be displayed", async function (this: glitchworld) {
-  await this.filterpage.verifyAllCoursesDisplayed();
+  await this.filterPage.verifyAllCoursesDisplayed();
 });
