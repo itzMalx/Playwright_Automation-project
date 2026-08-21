@@ -33,11 +33,9 @@ export class CourseManagementPage extends BasePage {
         await this.page.locator("button[data-slot='dialog-close']").first().click()
         const totalPages = Number((await this.totalPage.textContent()));
         for (let page = 1; page <= totalPages; page++) {
-            //await this.loading.first().waitFor({ state: "hidden" });
             const count = await this.courseNameList.count();
             for (let i = 0; i < count; i++) {
                 const course = (await this.courseNameList.nth(i).innerText()).trim();
-                //console.log(course);
                 if (course.includes(courseName)) {
                     await this.actionList.nth(i).click();
                     return;
@@ -50,6 +48,7 @@ export class CourseManagementPage extends BasePage {
         }
         throw new Error(`Course '${courseName}' not found`);
     }
+
     async clickNext() {
         await this.click(this.next)
     }
@@ -84,14 +83,12 @@ export class CourseManagementPage extends BasePage {
 
     async clickLastPage() {
         await this.page.waitForLoadState("networkidle");
-        //const count = await this.navigationButtons.count();
         await this.navigationButtons.last().click();
         await this.loading.first().waitFor({ state: "hidden" });
     }
 
     async clickFirstPage() {
         await this.page.waitForLoadState("networkidle");
-        //const count = await this.navigationButtons.count();
         await this.navigationButtons.first().click();
         await this.loading.first().waitFor({ state: "hidden" });
     }
@@ -106,16 +103,16 @@ export class CourseManagementPage extends BasePage {
 
     async isDataCountSatisfied() {
         while(!(await this.isNextDisabled())) {
-            if(await this.tableData.count()!==8){
+            if((await this.tableData.count())!==8){
                 return false;
-        }
-        await this.clickNext();
-        await this.loading.first().waitFor({ state: "hidden" });
+            }
+            await this.clickNext();
+            await this.loading.first().waitFor({ state: "hidden" });
         }
         return (await this.tableData.count())<=8;
     }
 
     async getDataCount(){
-        return (await this.getElements(this.tableData)).length
+        return await this.getCount(this.tableData);
     }
 }

@@ -9,10 +9,9 @@ export class DynamicFieldPage extends BasePage {
     constructor (page:Page){
         super(page);
         this.dynamicfield= this.page.locator("//div[@title='Dynamic Field Settings']");
-        this.clientmodel = this.page.locator('//button[text()="Client Modal"]');
-        this.coursecategory=this.page.locator('//button[text()="Course Category"]');
-        this.pedagogy=this.page.locator('//button[text()="Pedagogy"]');
-
+        this.clientmodel = this.page.getByRole('button', { name: 'Client Modal' });
+        this.coursecategory = this.page.getByRole('button', { name: 'Course Category' });
+        this.pedagogy = this.page.getByRole('button', { name: 'Pedagogy' });
     }
 
     async clickDynamicfield(){

@@ -4,82 +4,82 @@
     "elements": [
       {
         "description": "",
-        "id": "pedagogy-management;search-pedagogy-activity",
-        "keyword": "Scenario",
-        "line": 23,
-        "name": "Search pedagogy activity",
+        "id": "vetrivelb_07-07-2026_course_structure_pagination;verify-user-can-navigate-using-pagination-buttons",
+        "keyword": "Scenario Outline",
+        "line": 16,
+        "name": "Verify user can navigate using pagination buttons",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 6107418700
+              "duration": 5049845299
             }
           },
           {
             "arguments": [],
             "keyword": "Given ",
             "line": 5,
-            "name": "Admin is on the Dashboard page after login",
+            "name": "Admin on the Dashboard Page after Login",
             "match": {
-              "location": "src\\test\\step\\pedagogyManagement.ts:11"
+              "location": "src\\test\\step\\addCourseStructure.ts:11"
             },
             "result": {
               "status": "passed",
-              "duration": 1678471499
+              "duration": 1911706400
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
             "line": 6,
-            "name": "user clicks the Dynamic Field Settings icon",
+            "name": "Admin navigate to Course Management Page",
             "match": {
-              "location": "src\\test\\step\\pedagogyManagement.ts:17"
+              "location": "src\\test\\step\\addCourseStructure.ts:17"
             },
             "result": {
               "status": "passed",
-              "duration": 7169222999
+              "duration": 6445822900
             }
           },
           {
             "arguments": [],
-            "keyword": "And ",
-            "line": 7,
-            "name": "user clicks the Pedagogy button",
+            "keyword": "Given ",
+            "line": 10,
+            "name": "the user is on the \"1\" page of the Course Structure table",
             "match": {
-              "location": "src\\test\\step\\pedagogyManagement.ts:22"
+              "location": "src\\test\\step\\pagination.step.ts:54"
             },
             "result": {
               "status": "passed",
-              "duration": 478397799
+              "duration": 9257638199
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
-            "line": 24,
-            "name": "user enters activity in the activity search field",
+            "line": 11,
+            "name": "the user clicks the \"Next\" button",
             "match": {
-              "location": "src\\test\\step\\pedagogyManagement.ts:54"
+              "location": "src\\test\\step\\pagination.step.ts:18"
             },
             "result": {
               "status": "passed",
-              "duration": 10669341500
+              "duration": 129936699
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 25,
-            "name": "only the matching activity should be displayed in the table",
+            "line": 12,
+            "name": "the user should be navigated to the \"2\" page",
             "match": {
-              "location": "src\\test\\step\\pedagogyManagement.ts:60"
+              "location": "src\\test\\step\\pagination.step.ts:41"
             },
             "result": {
               "status": "passed",
-              "duration": 20361400
+              "duration": 36966300
             }
           },
           {
@@ -87,33 +87,1167 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 34107300
+              "duration": 32542000
             }
           }
         ],
         "tags": [
           {
-            "name": "@Mylambigai",
+            "name": "@Vetri",
             "line": 1
           },
           {
-            "name": "@Test",
-            "line": 22
+            "name": "@Navigation",
+            "line": 8
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "vetrivelb_07-07-2026_course_structure_pagination;verify-user-can-navigate-using-pagination-buttons",
+        "keyword": "Scenario Outline",
+        "line": 17,
+        "name": "Verify user can navigate using pagination buttons",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2283109300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Admin on the Dashboard Page after Login",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3097273900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Admin navigate to Course Management Page",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7905484199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 10,
+            "name": "the user is on the \"2\" page of the Course Structure table",
+            "match": {
+              "location": "src\\test\\step\\pagination.step.ts:54"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10297479999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "the user clicks the \"Previous\" button",
+            "match": {
+              "location": "src\\test\\step\\pagination.step.ts:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 115644599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "the user should be navigated to the \"1\" page",
+            "match": {
+              "location": "src\\test\\step\\pagination.step.ts:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18779699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 18582900
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Vetri",
+            "line": 1
+          },
+          {
+            "name": "@Navigation",
+            "line": 8
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "vetrivelb_07-07-2026_course_structure_pagination;verify-user-can-navigate-to-a-specific-page-using-the-page-number",
+        "keyword": "Scenario Outline",
+        "line": 27,
+        "name": "Verify user can navigate to a specific page using the page number",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2220048099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Admin on the Dashboard Page after Login",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1707187099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Admin navigate to Course Management Page",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6734368099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 21,
+            "name": "the user is on the Course Structure table",
+            "match": {
+              "location": "src\\test\\step\\pagination.step.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 21077299599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 22,
+            "name": "the user clicks page number \"2\"",
+            "match": {
+              "location": "src\\test\\step\\pagination.step.ts:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 69696800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 23,
+            "name": "the user should be navigated to the \"2\" page",
+            "match": {
+              "location": "src\\test\\step\\pagination.step.ts:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 37718300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 23020499
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Vetri",
+            "line": 1
+          },
+          {
+            "name": "@PageNumberNavigation",
+            "line": 19
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "vetrivelb_07-07-2026_course_structure_pagination;verify-user-can-navigate-to-a-specific-page-using-the-page-number",
+        "keyword": "Scenario Outline",
+        "line": 28,
+        "name": "Verify user can navigate to a specific page using the page number",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1936179000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Admin on the Dashboard Page after Login",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2078046900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Admin navigate to Course Management Page",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12900177500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 21,
+            "name": "the user is on the Course Structure table",
+            "match": {
+              "location": "src\\test\\step\\pagination.step.ts:12"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 30012626299,
+              "error_message": "locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[normalize-space()=\\'1\\']') to be visible\u001b[22m\n\n    at AllureCucumberWorld.<anonymous> (D:\\PAP\\Playwright_Automation-project\\src\\test\\step\\pagination.step.ts:13:58)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 22,
+            "name": "the user clicks page number \"10\"",
+            "match": {
+              "location": "src\\test\\step\\pagination.step.ts:36"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 23,
+            "name": "the user should be navigated to the \"10\" page",
+            "match": {
+              "location": "src\\test\\step\\pagination.step.ts:41"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 167333500
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Vetri",
+            "line": 1
+          },
+          {
+            "name": "@PageNumberNavigation",
+            "line": 19
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "vetrivelb_07-07-2026_course_structure_pagination;verify-appropriate-button-is-disabled-on-the-page",
+        "keyword": "Scenario Outline",
+        "line": 37,
+        "name": "Verify appropriate button is disabled on the page",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2154751000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Admin on the Dashboard Page after Login",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1743612900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Admin navigate to Course Management Page",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10973849400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 32,
+            "name": "the user is on the \"first\" page of the Course Structure table",
+            "match": {
+              "location": "src\\test\\step\\pagination.step.ts:54"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 30009432499,
+              "error_message": "page.waitForLoadState: Timeout 30000ms exceeded.\n    at CourseManagementPage.clickFirstPage (D:\\PAP\\Playwright_Automation-project\\src\\test\\pages\\courseManagementPage.ts:91:25)\n    at AllureCucumberWorld.<anonymous> (D:\\PAP\\Playwright_Automation-project\\src\\test\\step\\pagination.step.ts:57:37)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 33,
+            "name": "the \"previous\" button should be disabled",
+            "match": {
+              "location": "src\\test\\step\\pagination.step.ts:78"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 166657000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Vetri",
+            "line": 1
+          },
+          {
+            "name": "@ButtonDisablity",
+            "line": 30
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "vetrivelb_07-07-2026_course_structure_pagination;verify-appropriate-button-is-disabled-on-the-page",
+        "keyword": "Scenario Outline",
+        "line": 38,
+        "name": "Verify appropriate button is disabled on the page",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1913596699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Admin on the Dashboard Page after Login",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2302282499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Admin navigate to Course Management Page",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8876299199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 32,
+            "name": "the user is on the \"last\" page of the Course Structure table",
+            "match": {
+              "location": "src\\test\\step\\pagination.step.ts:54"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 53050483399,
+              "error_message": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//div[@class=\\'flex items-center gap-1\\']//button').last()\u001b[22m\n\n    at CourseManagementPage.clickLastPage (D:\\PAP\\Playwright_Automation-project\\src\\test\\pages\\courseManagementPage.ts:86:45)\n    at async AllureCucumberWorld.<anonymous> (D:\\PAP\\Playwright_Automation-project\\src\\test\\step\\pagination.step.ts:62:5)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 33,
+            "name": "the \"next\" button should be disabled",
+            "match": {
+              "location": "src\\test\\step\\pagination.step.ts:78"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 134717899
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Vetri",
+            "line": 1
+          },
+          {
+            "name": "@ButtonDisablity",
+            "line": 30
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "vetrivelb_07-07-2026_course_structure_pagination;verify-the-maximum-number-of-courses-displayed-on-a-page",
+        "keyword": "Scenario",
+        "line": 41,
+        "name": "Verify the maximum number of courses displayed on a page",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2074894100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Admin on the Dashboard Page after Login",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1752089999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Admin navigate to Course Management Page",
+            "match": {
+              "location": "src\\test\\step\\addCourseStructure.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7244642699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 42,
+            "name": "the user is on the \"1\" page of the Course Structure table",
+            "match": {
+              "location": "src\\test\\step\\pagination.step.ts:54"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9262827300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 43,
+            "name": "the page should display up to 8 courses",
+            "match": {
+              "location": "src\\test\\step\\pagination.step.ts:91"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6591300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 13703000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Vetri",
+            "line": 1
+          },
+          {
+            "name": "@PageSize",
+            "line": 40
           }
         ],
         "type": "scenario"
       }
     ],
-    "id": "pedagogy-management",
+    "id": "vetrivelb_07-07-2026_course_structure_pagination",
     "line": 2,
     "keyword": "Feature",
-    "name": "Pedagogy Management",
+    "name": "VetrivelB_07-07-2026_Course_Structure_Pagination",
     "tags": [
       {
-        "name": "@Mylambigai",
+        "name": "@Vetri",
         "line": 1
       }
     ],
-    "uri": "src\\test\\feature\\Dynamic_Field_Setting\\pedagogyManagement.feature"
+    "uri": "src\\test\\feature\\Course Management\\pagination.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "vetrivelb_09-07-2026_add_client_feature;verify-a-client-can-be-added-with-all-mandatory-field",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Verify a client can be added with all mandatory field",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1920982199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "the user is logged into the LMS SmartCliff website",
+            "match": {
+              "location": "src\\test\\step\\addModelServiceStep.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 15885927800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "the user clicks on the Dynamic Field Settings icon",
+            "match": {
+              "location": "src\\test\\step\\serviceModelStep.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 927157000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "the user navigated to the Client Modal",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5969824599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 12,
+            "name": "the user opens the Add New Client dialog",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 108122899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "the user enters client details",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 334173600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "clicks the \"Add Client\" button",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 72092300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "the client should be added successfully",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:62"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5014568200,
+              "error_message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Client added successfully')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"to.be.visible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Client added successfully')\u001b[22m\n\n    at captureRawStack (D:\\PAP\\Playwright_Automation-project\\node_modules\\playwright-core\\lib\\coreBundle.js:3172:17)\n    at callMatcherAsStep (D:\\PAP\\Playwright_Automation-project\\node_modules\\playwright\\lib\\matchers\\expect.js:12877:57)\n    at Object.toBeVisible (D:\\PAP\\Playwright_Automation-project\\node_modules\\playwright\\lib\\matchers\\expect.js:12867:23)\n    at AddClientPage.verifyClientAddedSuccessfully (D:\\PAP\\Playwright_Automation-project\\src\\test\\pages\\addClientModalPage.ts:52:72)\n    at AllureCucumberWorld.<anonymous> (D:\\PAP\\Playwright_Automation-project\\src\\test\\step\\addClientStep.ts:63:30)"
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 144528200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Vetri",
+            "line": 1
+          },
+          {
+            "name": "@WithMandatoryField",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "vetrivelb_09-07-2026_add_client_feature;verify-a-client-cannot-be-added-without-filling-all-mandatory-fields",
+        "keyword": "Scenario",
+        "line": 18,
+        "name": "Verify a client cannot be added without filling all mandatory fields",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2268198199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "the user is logged into the LMS SmartCliff website",
+            "match": {
+              "location": "src\\test\\step\\addModelServiceStep.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10907988399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "the user clicks on the Dynamic Field Settings icon",
+            "match": {
+              "location": "src\\test\\step\\serviceModelStep.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1413282699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "the user navigated to the Client Modal",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6920003599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 20,
+            "name": "the user opens the Add New Client dialog",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 106117199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 21,
+            "name": "the user leaves one or more mandatory fields empty",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 215222000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "clicks the \"Add Client\" button",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 99950100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 23,
+            "name": "the client should not be added",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10253499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 24,
+            "name": "appropriate validation messages should be displayed",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:71"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5021256600
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 27734700
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Vetri",
+            "line": 1
+          },
+          {
+            "name": "@WithoutMandatoryField",
+            "line": 17
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "vetrivelb_09-07-2026_add_client_feature;verify-clicking-the-cancel-button-closes-the-add-new-client-dialog",
+        "keyword": "Scenario",
+        "line": 27,
+        "name": "Verify clicking the Cancel button closes the Add New Client dialog",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2334235800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "the user is logged into the LMS SmartCliff website",
+            "match": {
+              "location": "src\\test\\step\\addModelServiceStep.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 15210834000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "the user clicks on the Dynamic Field Settings icon",
+            "match": {
+              "location": "src\\test\\step\\serviceModelStep.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4024615499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "the user navigated to the Client Modal",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3900619100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 29,
+            "name": "the user opens the Add New Client dialog",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 85519099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 30,
+            "name": "the user enters client details",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 285816099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 31,
+            "name": "clicks the \"Cancel\" button",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 86228200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 32,
+            "name": "the Add New Client dialog should be closed",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:79"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 340140299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 33,
+            "name": "the client should not be added",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6130999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 17873699
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Vetri",
+            "line": 1
+          },
+          {
+            "name": "@CancelButton",
+            "line": 26
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "vetrivelb_09-07-2026_add_client_feature;verify-a-client-cannot-be-added-with-an-existing-email-address",
+        "keyword": "Scenario",
+        "line": 36,
+        "name": "Verify a client cannot be added with an existing email address",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2124547200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "the user is logged into the LMS SmartCliff website",
+            "match": {
+              "location": "src\\test\\step\\addModelServiceStep.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11537150099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "the user clicks on the Dynamic Field Settings icon",
+            "match": {
+              "location": "src\\test\\step\\serviceModelStep.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 914687500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "the user navigated to the Client Modal",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3692988599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 38,
+            "name": "the user opens the Add New Client dialog",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 101581200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 39,
+            "name": "the user enters client details with an existing email address",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 290646799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 40,
+            "name": "clicks the \"Add Client\" button",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 88491000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 41,
+            "name": "the client should not be added",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10946300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 42,
+            "name": "an appropriate duplicate email validation message should be displayed",
+            "match": {
+              "location": "src\\test\\step\\addClientStep.ts:75"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5021900100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 19022999
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Vetri",
+            "line": 1
+          },
+          {
+            "name": "@DuplicateClient",
+            "line": 35
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "vetrivelb_09-07-2026_add_client_feature",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "VetrivelB_09-07-2026_Add_Client_Feature",
+    "tags": [
+      {
+        "name": "@Vetri",
+        "line": 1
+      }
+    ],
+    "uri": "src\\test\\feature\\Dynamic_Field_Setting\\addClientModal.feature"
   }
 ]

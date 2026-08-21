@@ -1,10 +1,57 @@
-[15-07-2026 18:05:00] INFO  | Browser Launched
-[15-07-2026 18:05:06] INFO  | Navigating to LMS SmartCliff Login Page
-[15-07-2026 18:05:06] INFO  | Entering email: testing1@gmail.com
-[15-07-2026 18:05:06] INFO  | Entering password
-[15-07-2026 18:05:07] INFO  | Login successfull!
-[15-07-2026 18:05:15] INFO  | Navigated to Dynamic Field Setting page
-[15-07-2026 18:05:15] INFO  | Click Pedagogy
-[15-07-2026 18:05:15] INFO  | Searching: I Do
-[15-07-2026 18:05:26] INFO  | I Do verified
-[15-07-2026 18:05:26] INFO  | Browser Closed
+[21-08-2026 21:42:42] INFO  | Browser Launched
+[21-08-2026 21:42:47] INFO  | Navigating to LMS SmartCliff Login Page
+[21-08-2026 21:42:48] INFO  | Entering email: testing1@gmail.com
+[21-08-2026 21:42:48] INFO  | Entering password
+[21-08-2026 21:42:49] INFO  | Login successfull!
+[21-08-2026 21:42:55] INFO  | Navigate to Course Management page
+[21-08-2026 21:43:07] INFO  | Navigating to LMS SmartCliff Login Page
+[21-08-2026 21:43:09] INFO  | Entering email: testing1@gmail.com
+[21-08-2026 21:43:09] INFO  | Entering password
+[21-08-2026 21:43:10] INFO  | Login successfull!
+[21-08-2026 21:43:18] INFO  | Navigate to Course Management page
+[21-08-2026 21:43:31] INFO  | Navigating to LMS SmartCliff Login Page
+[21-08-2026 21:43:31] INFO  | Entering email: testing1@gmail.com
+[21-08-2026 21:43:31] INFO  | Entering password
+[21-08-2026 21:43:32] INFO  | Login successfull!
+[21-08-2026 21:43:39] INFO  | Navigate to Course Management page
+[21-08-2026 21:44:02] INFO  | Navigating to LMS SmartCliff Login Page
+[21-08-2026 21:44:03] INFO  | Entering email: testing1@gmail.com
+[21-08-2026 21:44:03] INFO  | Entering password
+[21-08-2026 21:44:04] INFO  | Login successfull!
+[21-08-2026 21:44:17] INFO  | Navigate to Course Management page
+[21-08-2026 21:44:48] ERROR | Scenario Failed: Verify user can navigate to a specific page using the page number
+[21-08-2026 21:44:50] INFO  | Navigating to LMS SmartCliff Login Page
+[21-08-2026 21:44:51] INFO  | Entering email: testing1@gmail.com
+[21-08-2026 21:44:51] INFO  | Entering password
+[21-08-2026 21:44:51] INFO  | Login successfull!
+[21-08-2026 21:45:02] INFO  | Navigate to Course Management page
+[21-08-2026 21:45:33] ERROR | Scenario Failed: Verify appropriate button is disabled on the page
+[21-08-2026 21:45:35] INFO  | Navigating to LMS SmartCliff Login Page
+[21-08-2026 21:45:36] INFO  | Entering email: testing1@gmail.com
+[21-08-2026 21:45:36] INFO  | Entering password
+[21-08-2026 21:45:37] INFO  | Login successfull!
+[21-08-2026 21:45:46] INFO  | Navigate to Course Management page
+[21-08-2026 21:46:39] ERROR | Scenario Failed: Verify appropriate button is disabled on the page
+[21-08-2026 21:46:41] INFO  | Navigating to LMS SmartCliff Login Page
+[21-08-2026 21:46:42] INFO  | Entering email: testing1@gmail.com
+[21-08-2026 21:46:42] INFO  | Entering password
+[21-08-2026 21:46:43] INFO  | Login successfull!
+[21-08-2026 21:46:50] INFO  | Navigate to Course Management page
+[21-08-2026 21:47:01] INFO  | Navigating to LMS SmartCliff Login Page
+[21-08-2026 21:47:04] INFO  | Entering email: testing1@gmail.com
+[21-08-2026 21:47:04] INFO  | Entering password
+[21-08-2026 21:47:17] INFO  | clicking dynamic settings
+[21-08-2026 21:47:30] ERROR | Scenario Failed: Verify a client can be added with all mandatory field
+[21-08-2026 21:47:32] INFO  | Navigating to LMS SmartCliff Login Page
+[21-08-2026 21:47:33] INFO  | Entering email: testing1@gmail.com
+[21-08-2026 21:47:33] INFO  | Entering password
+[21-08-2026 21:47:43] INFO  | clicking dynamic settings
+[21-08-2026 21:47:59] INFO  | Navigating to LMS SmartCliff Login Page
+[21-08-2026 21:48:00] INFO  | Entering email: testing1@gmail.com
+[21-08-2026 21:48:00] INFO  | Entering password
+[21-08-2026 21:48:14] INFO  | clicking dynamic settings
+[21-08-2026 21:48:25] INFO  | Navigating to LMS SmartCliff Login Page
+[21-08-2026 21:48:26] INFO  | Entering email: testing1@gmail.com
+[21-08-2026 21:48:26] INFO  | Entering password
+[21-08-2026 21:48:37] INFO  | clicking dynamic settings
+[21-08-2026 21:48:47] INFO  | Browser Closed
